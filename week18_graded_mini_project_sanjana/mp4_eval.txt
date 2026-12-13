@@ -1,0 +1,47 @@
+
+TASK: How many vacation days do I have, and what percent of the year is that?
+Thought -> use lookup with {'key': 'vacation_days'}
+Observation <- 20
+Thought -> use calculate with {'expression': '20 / 365 * 100'}
+Observation <- 5.47945205479452
+ANSWER: You have 20 vacation days - about 5.5% of the year.
+
+TASK: What is the total headcount across HR and IT?
+Thought -> use lookup with {'key': 'hr_headcount'}
+Observation <- 12
+Thought -> use lookup with {'key': 'it_headcount'}
+Observation <- 8
+Thought -> use calculate with {'expression': '12 + 8'}
+Observation <- 20
+ANSWER: Total headcount across HR and IT is 20.
+
+TASK: How do I set up the VPN?
+Thought -> use search_docs with {'query': 'vpn'}
+Observation <- VPN: install the client from the portal and sign in with SSO.
+ANSWER: Install the VPN client from the portal and sign in with SSO.
+
+TASK: How many weeks is my vacation allowance?
+Thought -> use lookup with {'key': 'vacation_days'}
+Observation <- 20
+Thought -> use convert_days_to_weeks with {'days': '20'}
+Observation <- 2.9 weeks
+ANSWER: 20 vacation days is about 2.9 weeks.
+
+TASK: What is 10 divided by 0?
+Thought -> use calculate with {'expression': '10 / 0'}
+Observation <- ERROR: ZeroDivisionError: division by zero
+ANSWER: I hit a problem running a tool and can't complete that safely.
+
+=== One Task of My Own (2 tools: lookup + calculate) ===
+TASK: How many vacation days do 3 employees receive in total?
+Thought -> use lookup with {'key': 'vacation_days'}
+Observation <- 20
+Thought -> use calculate with {'expression': '20 * 3'}
+Observation <- 60
+ANSWER: Three employees receive 60 vacation days in total.
+
+=== Metrics ===
+Task completion: 6/6 (100.0%)
+Tool calls made: 11
+Tool calls failed: 1
+True tool-success rate: 90.9%

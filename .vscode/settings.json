@@ -16,5 +16,6 @@
       ]
     }
   },
-  "terminal.integrated.defaultProfile.osx": "zsh-venv"
+  "terminal.integrated.defaultProfile.osx": "zsh-venv",
+  "python-envs.defaultEnvManager": "ms-python.python:venv"
 }
